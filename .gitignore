@@ -1,0 +1,9 @@
+
+Classification/tf-env/
+Classification/.venv/
+Classification/venv/
+Classification/pip-install.err.log
+Classification/pip-install.log
+Classification/upload/
+__pycache__/
+*.pyc
